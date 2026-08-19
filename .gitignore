@@ -1,0 +1,28 @@
+# Python virtual environment
+backend/venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Node dependencies
+frontend/node_modules/
+
+# React build
+frontend/dist/
+frontend/build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
